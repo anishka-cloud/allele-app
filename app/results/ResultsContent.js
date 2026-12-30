@@ -3046,6 +3046,7 @@ const SEASON_EDIT_URLS = {
   "dark-winter": "https://shopmy.us/collections/8793294",
   "dark-autumn": "https://shopmy.us/collections/8817771",
   "light-summer": "https://shopmy.us/collections/8817917",
+  "true-winter": "https://shopmy.us/collections/10502482",
 };
 
 function SeasonEdit({ seasonId, seasonName }) {
@@ -3114,7 +3115,7 @@ function SeasonEdit({ seasonId, seasonName }) {
           }}
         >
           {hasOwn
-            ? `Coats, knits, dresses and accessories picked in the ${seasonName} palette.`
+            ? (seasonId === "true-winter" ? `A starter selection of clothes in the ${seasonName} palette.` : `Coats, knits, dresses and accessories picked in the ${seasonName} palette.`)
             : `Coats, knits, dresses and accessories picked by color season. Your ${seasonName} edit is coming soon.`}
         </p>
 
