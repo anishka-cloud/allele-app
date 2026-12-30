@@ -3046,6 +3046,7 @@ const SEASON_EDIT_URLS = {
   "dark-winter": "https://shopmy.us/collections/8793294",
   "dark-autumn": "https://shopmy.us/collections/8817771",
   "light-summer": "https://shopmy.us/collections/8817917",
+  "true-winter": "https://shopmy.us/collections/10502482",
 };
 
 function SeasonEdit({ seasonId, seasonName }) {
