@@ -3115,7 +3115,7 @@ function SeasonEdit({ seasonId, seasonName }) {
           }}
         >
           {hasOwn
-            ? `Coats, knits, dresses and accessories picked in the ${seasonName} palette.`
+            ? (seasonId === "true-winter" ? `A starter selection of clothes in the ${seasonName} palette.` : `Coats, knits, dresses and accessories picked in the ${seasonName} palette.`)
             : `Coats, knits, dresses and accessories picked by color season. Your ${seasonName} edit is coming soon.`}
         </p>
 
